@@ -1,0 +1,76 @@
+
+
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    height: 100vh;
+    margin: 0; /* garante que o body ocupe toda a tela sem espaçamento */
+    display: flex;
+    align-items: center;      /* alinha verticalmente */
+    justify-content: center;  /* alinha horizontalmente */
+    flex-direction: column;   /* organiza elementos em coluna */
+    background: url(imagens/fundologin.jpg) no-repeat center center fixed;
+    background-size: cover;
+}
+
+
+#formLogin {
+    background-color: rgba(102, 103, 102, 0.428);
+    backdrop-filter: blur(30px);
+    padding:110px 110px;
+    border-radius: 10px;
+    width: 100%;
+    max-width:600px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    justify-items: center;
+    text-align: center  ;
+}
+
+
+#formLogin input[type="email"],
+#formLogin input[type="password"],
+#formLogin input[type="text"] {
+    width: 50%;
+    padding: 15px 20px;
+    border: 2px solid #ccc;
+    border-radius: 60px;
+    font-size: 20px;
+    justify-items: center;
+    text-align: center;
+    
+}
+
+
+#formLogin button {
+    background-color:  green;
+    color: rgb(255, 255, 255);
+    padding: 15px 20px;
+    border: none;
+    border-radius: 6px;
+    font-size: 20px;
+    width: 30%;
+    text-align: center;
+    justify-items: center;
+}
+
+
+#formLogin button:hover {
+    background-color: darkgreen;
+}
+
+h1 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 20px;
+    font-size: 3em;
+}
+
+/* Garante que o container não atrapalhe o centramento */
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+}
+

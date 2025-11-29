@@ -1,0 +1,77 @@
+
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: url(imagens/fundocadastro.jpg) no-repeat center center fixed;
+    background-size: cover;
+    height: 100vh;
+    display: flex;
+    align-items: center ;   
+    justify-content: center;
+    margin: 0;
+
+
+}
+
+.container {
+    background-color: rgba(202, 202, 202, 0.474);
+    backdrop-filter: blur(30px);
+    padding: 40px 30px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 700px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    color: vrgb(255, 255, 255);
+    justify-items:center;
+}
+
+.box {
+    margin: 140px;
+    justify-items: left;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 6px;
+    color: #ffffff;
+}
+
+input[type="email"],
+input[type="password"],
+input[type="text"] {
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #ccc;
+    border-radius: 60px;
+    font-size: 20px;
+    justify-items: left;
+    
+}
+
+
+
+
+.button {
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+    background-color: green;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 20px;
+    cursor: pointer;
+    justify-items: center;
+    
+}
+.button:hover {
+    background-color: darkgreen;
+}
+
+h3 {
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 3px;
+    font-size: 2.5em;
+}
+
+

@@ -1,0 +1,2217 @@
+[
+  {
+    "id": 1,
+    "nome": "Driver Parallel Lines",
+    "preco": "R$ 79,90",
+    "plataforma": "Xbox Classico",
+    "descricao": "Driver: Parallel Lines é o quarto jogo da série Driver, lançado em março de 2006 para Xbox e PlayStation 2, e posteriormente para PC e Wii.Trata-se de um jogo de ação e direção em mundo aberto, com foco em perseguições de carro, condução intensa e uma história de vingança..",
+    "imagem": "imagens/xbox/xbox/xbox1.png",
+    "botao":"b1",
+    "video": "bdGiJGu31RU"
+  },
+  {
+    "id": 2,
+    "nome": "Metal Gear Solid 2",
+    "preco": "R$ 89,90",
+    "plataforma": "Xbox Classico",
+    "descricao": "Metal Gear Solid 2: Substance é a versão expandida do aclamado Metal Gear Solid 2: Sons of Liberty, desenvolvido por Hideo Kojima. O jogo combina ação, espionagem e narrativa cinematográfica em uma experiência imersiva..",
+    "imagem": "imagens/xbox/xbox/xbox2.png",
+    "botao":"b1",
+    "video": "gvCUGYBRUM4"
+  },
+  {
+    "id": 3,
+    "nome": "The King of Fighters ",
+    "preco": "R$ 119,90",
+    "plataforma": "Xbox Classico",
+    "descricao": "The King of Fighters é um jogo de luta em equipes 3 vs 3 da lendária série The King of Fighters, lançado originalmente pela SNK Corporation. Nesta edição, o sistema de batalha foi refinado e traz um dos elencos mais amplos da franquia, reunindo personagens clássicos de diversos universos SNK. O resultado é uma experiência altamente competitiva, com combates rápidos, estratégias de equipe e acabamento visual típico dos arcades da era Neo Geo. Ideal para fãs de luta 2D que buscam retrô­ação pura e desafio.",
+    "imagem": "imagens/xbox/xbox/xbox3.png",
+    "botao":"b1",
+    "video": "5o2hSFkYYe8"
+  },
+  {
+    "id": 4,
+    "nome": "Forza Motorsport",
+    "preco": "R$ 99,90",
+    "plataforma": "Xbox Classico",
+    "descricao": "Forza Motorsport é um simulador de corridas para Xbox lançado em 2005, desenvolvido pela Turn 10 Studios. O jogo oferece mais de 200 carros de várias fabricantes, 30 pistas entre reais e fictícias, e um avançado sistema de direção com física detalhada, incluindo efeitos de suspensão, pneus e forças-G. Inclui modo carreira com diferentes classes de corrida, modos de tempo e arcade, e permite personalização completa dos veículos",
+    "imagem": "imagens/xbox/xbox/xbox4.png",
+    "botao":"b1",
+    "video": "djBBwE-JHJs"
+  },
+  {
+    "id": 5,
+    "nome": "Need For Speed Underground",
+    "preco": "R$ 69,90",
+    "plataforma": "Xbox Classico",
+    "descricao": "Need for Speed: Underground (2003) é um jogo de corrida urbana focado em corridas de rua e personalização de carros. Ambientado em uma cidade fictícia à noite, o jogador corre em circuitos, sprints, drag e drift, melhorando desempenho e visual de veículos como Honda Civic, Nissan Skyline e Toyota Supra. Com trilha sonora marcante e estilo inspirado na cultura underground, o jogo se tornou um clássico, influenciando toda a franquia Need for Speed.",
+    "imagem": "imagens/xbox/xbox/xbox5.png",
+    "botao":"b1",
+    "video": "vS-YJAWC3Q4"
+  },
+  {
+    "id": 6,
+    "nome": "Halo 2",
+    "preco": "R$ 129,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"Halo 2 é um jogo de tiro em primeira pessoa (FPS) lançado em 2004 pela Bungie para Xbox, sequência do aclamado Halo: Combat Evolved. Ele continua a história do Master Chief, um supersoldado conhecido como Spartan, na luta contra a aliança alienígena Covenant e a ameaça dos Flood.",
+    "imagem": "imagens/xbox/xbox/xbox6.png",
+    "botao":"b1",
+    "video": "4ycOwVPqbxA"
+  },
+  {
+    "id": 7,
+    "nome": "Baldur’s Gate Dark Alliance II",
+    "preco": "R$ 79,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"Baldur’s Gate: Dark Alliance II é um jogo de ação e RPG lançado em 2004 para PlayStation 2, Xbox e GameCube. É a sequência de Baldur’s Gate: Dark Alliance, ambientada no universo de Forgotten Realms, de Dungeons & Dragons.",
+    "imagem": "imagens/xbox/xbox/xbox7.png",
+    "botao":"b1",
+    "video": "UM95ngzoqrU"
+  },
+  {
+    "id": 8,
+    "nome": "Castelvania",
+    "preco": "R$ 139,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"Castlevania é uma famosa franquia de jogos de ação e aventura criada pela Konami em 1986. A série é conhecida por seu estilo plataforma 2D (nos primeiros títulos) e mais tarde por aventuras em 3D, com foco em exploração, combate contra monstros e chefes, e uma atmosfera gótica sombria.",
+    "imagem": "imagens/xbox/xbox/xbox8.png",
+    "botao":"b1",
+    "video": "RnkoT1o_LwA"
+  },
+  {
+    "id": 9,
+    "nome": "Fable",
+    "preco": "R$ 69,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"Fable é um jogo de ação e RPG lançado em 2004 pela Lionhead Studios. O jogador vive a jornada de um herói em Albion, cujas escolhas morais moldam sua aparência e o rumo da história. Com combates, magias e decisões que afetam o mundo, Fable se destacou pela liberdade de escolha e se tornou um clássico dos RPGs.",
+    "imagem": "imagens/xbox/xbox/xbox9.png",
+    "botao":"b1",
+    "video": "7MHKaGbk63g"
+  },
+  {
+    "id": 10,
+    "nome": "Hitman 2",
+    "preco": "R$ 99,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"Hitman 2 (2002) é um jogo de ação e furtividade da IO Interactive. O jogador controla o Agente 47, um assassino profissional que usa disfarces e estratégia para eliminar alvos em missões pelo mundo. Com liberdade de abordagem e foco em planejamento e stealth, tornou-se um clássico do gênero.",
+    "imagem": "imagens/xbox/xbox/xbox10.png",
+    "botao":"b1",
+    "video": "Wu1Aii7scBo"
+  },
+  {
+    "id": 11,
+    "nome": "Black",
+    "preco": "R$ 89,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"Black é um jogo de tiro em primeira pessoa (FPS) lançado em 2006 pela Criterion Games. Conhecido por seus gráficos realistas, som intenso e destruição de cenários, o jogo coloca o jogador no papel de um agente da CIA em missões contra terroristas. Com ação cinematográfica e foco em combates explosivos, Black se destacou como um dos FPS mais marcantes do PlayStation 2 e Xbox.",
+    "imagem": "imagens/xbox/xbox/xbox11.png",
+    "botao":"b1",
+    "video": "G_FeNewtM_I"
+  },
+  {
+    "id": 12,
+    "nome": "Fifa Street ",
+    "preco": "R$ 29,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"FIFA Street é um jogo de futebol de rua lançado em 2005 pela EA Sports BIG. Diferente do FIFA tradicional, o foco é em dribles, estilo e jogadas acrobáticas, com partidas em pequenos campos urbanos ao redor do mundo. Com jogabilidade rápida e arcade, FIFA Street valoriza a habilidade individual e o espetáculo, trazendo jogadores famosos em partidas cheias de estilo e criatividade.",
+    "imagem": "imagens/xbox/xbox/xbox12.png",
+    "botao":"b1",
+    "video": "xPCRvVKiHn0"
+  },
+
+
+
+  {
+    "id": 13,
+    "nome": "Battlefield 4",
+    "preco": "R$ 179,90",
+    "plataforma": "Xbox 360",
+    "descricao":"Battlefield 4 (BF4) é um jogo de tiro em primeira pessoa desenvolvido pela DICE e publicado pela Electronic Arts. Lançado em 2013, ele se destaca por seus gráficos realistas, ambientes destrutíveis e batalhas em larga escala. O jogo oferece uma campanha single-player ambientada em conflitos modernos e um modo multiplayer intenso, com veículos terrestres, aéreos e navais, suportando até 64 jogadores em mapas dinâmicos.",
+    "imagem": "imagens/xbox/xbox360/360 1.png",
+    "botao":"b1",
+    "video": "fifBRUfmqUI"
+  },
+  {
+    "id": 14,
+    "nome": "Assassin's Creed IV: Black Flag",
+    "preco": "R$ 279,90",
+    "plataforma": "Xbox 360",
+    "descricao":"Assassin’s Creed IV: Black Flag é um jogo de ação e aventura lançado em 2013 pela Ubisoft. Ambientado na Era de Ouro da Pirataria, ele segue Edward Kenway, um pirata e assassino que navega pelo Caribe explorando ilhas, lutando em batalhas navais e enfrentando templários. O jogo combina mundo aberto, exploração marítima e combate furtivo.",
+    "imagem": "imagens/xbox/xbox360/360 2.png",
+    "botao":"b1",
+    "video": "fL22YB26C6E"
+  },
+  {
+    "id": 15,
+    "nome": "Dark Souls II",
+    "preco": "R$ 299,90",
+    "plataforma": "Xbox 360",
+    "descricao":"Dark Souls II é um jogo de ação e RPG lançado em 2014 pela FromSoftware. Conhecido por sua alta dificuldade e atmosfera sombria, o jogo se passa no reino decadente de Drangleic, onde o jogador enfrenta inimigos desafiadores, explora ambientes interconectados e busca quebrar uma maldição eterna.",
+    "imagem": "imagens/xbox/xbox360/360 3.png",
+    "botao":"b1",
+    "video": "nM8bOsRNUUc"
+  },
+  {
+    "id": 16,
+    "nome": "Call of Duty: Advanced Warfare",
+    "preco": "R$ 99,90",
+    "plataforma": "Xbox 360",
+    "descricao":"Call of Duty: Advanced Warfare é um jogo de tiro em primeira pessoa lançado em 2014 pela Sledgehammer Games. Ambientado em um futuro próximo, ele introduz tecnologia militar avançada e exoesqueletos, oferecendo mobilidade e combate dinâmico. A campanha segue o soldado Jack Mitchell em uma guerra global dominada por uma poderosa corporação privada.",
+    "imagem": "imagens/xbox/xbox360/360 4.png",
+    "botao":"b1",
+    "video": "8RMP8kjksH8"
+  },
+  {
+    "id": 17,
+    "nome": "Minecraft",
+    "preco": "R$ 99,90",
+    "plataforma": "Xbox 360",
+    "descricao":"Minecraft é um jogo de mundo aberto lançado em 2011 pela Mojang, onde os jogadores podem explorar, construir e sobreviver em um mundo feito de blocos, utilizando criatividade e recursos para criar praticamente qualquer coisa.",
+    "imagem": "imagens/xbox/xbox360/360 5.png",
+    "botao":"b1",
+    "video": "rvlwWiskcLk"
+  },
+  {
+    "id": 18,
+    "nome": "Final Fantasy XIII",
+    "preco": "R$ 129,90",
+    "plataforma": "Xbox 360",
+    "descricao":"Final Fantasy XIII é um jogo de RPG lançado em 2009 pela Square Enix. Ambientado no mundo futurista de Cocoon e Pulse, acompanha Lightning e seus aliados lutando contra um destino imposto pelos deuses. O jogo é conhecido por seus gráficos detalhados, sistema de combate dinâmico e enredo emocional.",
+    "imagem": "imagens/xbox/xbox360/360 6.png",
+    "botao":"b1",
+    "video": "JYvXnEgz1KA"
+  },
+  {
+    "id": 19,
+    "nome": "Metalgear Rising: Revengeance",
+    "preco": "R$ 79,90",
+    "plataforma": "Xbox 360",
+    "descricao":"Metal Gear Rising: Revengeance é um jogo de ação lançado em 2013 pela PlatinumGames e Konami. Ele segue Raiden, um ciborgue ninja, em batalhas rápidas e intensas contra inimigos poderosos. O jogo se destaca pelo combate com espadas de alta velocidade, trilha sonora marcante e estilo cinematográfico.",
+    "imagem": "imagens/xbox/xbox360/360 7.png",
+    "botao":"b1",
+    "video": "1CU687VjXWo"
+  },
+  {
+    "id": 20,
+    "nome": "Battlefield 3 ",
+    "preco": "R$ 179,90",
+    "plataforma": "Xbox 360",
+    "descricao":"Battlefield 3 é um jogo de tiro em primeira pessoa lançado em 2011 pela DICE e EA. Conhecido por seus gráficos realistas, mapas amplos e batalhas com veículos, o jogo traz uma campanha militar moderna e um modo multiplayer intenso com foco em trabalho em equipe e destruição de cenários.",
+    "imagem": "imagens/xbox/xbox360/360 8.png",
+    "botao":"b1",
+    "video": "AzA4dv0xkzg"
+  },
+  {
+    "id": 21,
+    "nome": "Skyrim",
+    "preco": "R$ 299,90",
+    "plataforma": "Xbox 360",
+    "descricao":"The Elder Scrolls V: Skyrim é um RPG de mundo aberto lançado em 2011 pela Bethesda. O jogo se passa na província de Skyrim, onde o jogador assume o papel do Dragonborn, explorando vastas paisagens, completando missões, enfrentando dragões e moldando seu próprio destino em um mundo cheio de liberdade e magia.",
+    "imagem": "imagens/xbox/xbox360/360 9.png",
+    "botao":"b1",
+    "video": "JSRtYpNRoN0"
+  },
+  {
+    "id": 22,
+    "nome": "Dragon Age II",
+    "preco": "R$ 99,90",
+    "plataforma": "Xbox 360",
+    "descricao":"Dragon Age II é um RPG lançado em 2011 pela BioWare. O jogo acompanha Hawke, um herói que sobe ao poder em Kirkwall, enfrentando conflitos políticos e ameaças mágicas, com escolhas do jogador que influenciam a história e os relacionamentos.",
+    "imagem": "imagens/xbox/xbox360/360 10.png",
+    "botao":"b1",
+    "video": "3YOThs2ePcE"
+  },
+  {
+    "id": 23,
+    "nome": "Tomb Raider",
+    "preco": "R$ 99,90",
+    "plataforma": "Xbox 360",
+    "descricao":"Tomb Raider (2013) é um jogo de ação e aventura que reinicia a série, mostrando Lara Croft em sua primeira grande expedição. O jogo foca em exploração, resolução de puzzles e sobrevivência em ambientes perigosos, enquanto Lara se transforma em uma aventureira endurecida.",
+    "imagem": "imagens/xbox/xbox360/360 11.png",
+    "botao":"b1",
+    "video": "dmAtml-qEuU"
+  },
+  {
+    "id": 24,
+    "nome": "Far Cry 4",
+    "preco": "R$ 119,90",
+    "plataforma": "Xbox 360",
+    "descricao":"Far Cry 4 é um jogo de tiro em primeira pessoa lançado em 2014 pela Ubisoft. Situado nas montanhas do Himalaia, o jogador assume o papel de Ajay Ghale, envolvendo-se em uma guerra civil contra o ditador Pagan Min, com grande foco em exploração de mundo aberto, combate dinâmico e veículos variados.",
+    "imagem": "imagens/xbox/xbox360/360 12.png",
+    "botao":"b1",
+    "video": "quIL25clEC0"
+  },
+
+
+
+  {
+    "id": 25,
+    "nome": "Monster Hunter World ",
+    "preco": "R$ 79,90",
+    "plataforma": "Xbox one",
+    "descricao":"Monster Hunter: World é um RPG de ação lançado em 2018 pela Capcom. Nele, o jogador caça monstros gigantes em um mundo aberto detalhado, coletando recursos para criar armas e armaduras cada vez mais poderosas, sozinho ou em modo cooperativo com outros caçadores.",
+    "imagem": "imagens/xbox/xboxone/one1.png",
+    "botao":"b1",
+    "video": "KsmAreIFel0"
+  },
+  {
+    "id": 26,
+    "nome": "Need For Speed ",
+    "preco": "R$ 179,90",
+    "plataforma": "Xbox one",
+    "descricao":"Need for Speed (2015) é um jogo de corrida que reinicia a série, focando em corridas de rua, personalização detalhada de carros e perseguições policiais cinematográficas, com um mundo aberto inspirado em ambientes urbanos.",
+    "imagem": "imagens/xbox/xboxone/one2.png",
+    "botao":"b1",
+    "video": "Y5wssYZHVWc"
+  },
+  {
+    "id": 27,
+    "nome": "Fifa 2020",
+    "preco": "R$ 299,90",
+    "plataforma": "Xbox one",
+    "descricao":"FIFA 20 é um jogo de futebol lançado em 2019 pela EA Sports. Ele apresenta modos de jogo realistas, incluindo Ultimate Team e Volta Football, com melhorias em jogabilidade, física da bola e inteligência artificial dos jogadores.",
+    "imagem": "imagens/xbox/xboxone/one3.png",
+    "botao":"b1",
+    "video": "m-J2fBA_4V4"
+  },
+  {
+    "id": 28,
+    "nome": "Guardians of the Galaxy ",
+    "preco": "R$ 99,90",
+    "plataforma": "Xbox one",
+    "descricao":"Marvel’s Guardians of the Galaxy (2021) é um jogo de ação e aventura em terceira pessoa, onde o jogador controla Star-Lord e lidera os Guardiões da Galáxia em uma missão para salvar a galáxia. O jogo combina combate dinâmico, decisões de história e interações humorísticas entre os personagens.",
+    "imagem": "imagens/xbox/xboxone/one4.png",
+    "botao":"b1",
+    "video": "4jVBxuitOZI"
+  },
+  {
+    "id": 29,
+    "nome": "Destiny The Colection",
+    "preco": "R$ 299,90",
+    "plataforma": "Xbox one",
+    "descricao":"Destiny: The Collection é um jogo de tiro em primeira pessoa com elementos de RPG online, lançado pela Bungie. Inclui Destiny e todas as suas expansões, permitindo aos jogadores explorar mundos sci-fi, completar missões cooperativas, participar de assaltos e batalhas PvP.",
+    "imagem": "imagens/xbox/xboxone/one5.png",
+    "botao":"b1",
+    "video": "OAKvVXAAheo"
+  },
+  {
+    "id": 30,
+    "nome": "Red Read Redemption II",
+    "preco": "R$ 129,90",
+    "plataforma": "Xbox one",
+    "descricao":"Red Dead Redemption II é um jogo de ação e aventura em mundo aberto lançado em 2018 pela Rockstar Games. Ele segue Arthur Morgan, um fora da lei da gangue Van der Linde, em uma narrativa épica sobre crime, lealdade e sobrevivência no Velho Oeste, com exploração detalhada, missões imersivas e interações realistas com o mundo.",
+    "imagem": "imagens/xbox/xboxone/one6.png",
+    "botao":"b1",
+    "video": "GBExQg7OYvE"
+  },
+  {
+    "id": 31,
+    "nome": "Halo: The Master Chief Collection",
+    "preco": "R$ 279,90",
+    "plataforma": "Xbox one",
+    "descricao":"Halo: The Master Chief Collection é uma coletânea de jogos de tiro em primeira pessoa da série Halo, lançada em 2014/2015 pela 343 Industries. Inclui os títulos principais da saga, permitindo jogar a campanha do Master Chief e modos multijogador remasterizados com gráficos e performance aprimorados.",
+    "imagem": "imagens/xbox/xboxone/one7.png",
+    "botao":"b1",
+    "video": "ZDvYJGquXgE"
+  },
+  {
+    "id": 32,
+    "nome": "Metal Gear Solid V: The Phantom Pain",
+    "preco": "R$ 179,90",
+    "plataforma": "Xbox one",
+    "descricao":"Metal Gear Solid V: The Phantom Pain é um jogo de ação e stealth lançado em 2015 por Hideo Kojima e Konami. O jogador controla Venom Snake, liderando operações militares em um mundo aberto, com missões furtivas, estratégia tática e liberdade de abordagem.",
+    "imagem": "imagens/xbox/xboxone/one8.png",
+    "botao":"b1",
+    "video": "H7MDcK5TMQA"
+  },
+  {
+    "id": 33,
+    "nome": "Dark Souls III ",
+    "preco": "R$ 229,90",
+    "plataforma": "Xbox one",
+    "descricao":"Dark Souls III é um jogo de ação e RPG lançado em 2016 pela FromSoftware. Conhecido por sua alta dificuldade, combate estratégico e ambientes sombrios e interconectados, o jogador enfrenta inimigos desafiadores e chefes épicos enquanto explora o reino em decadência de Lothric.",
+    "imagem": "imagens/xbox/xboxone/one9.png",
+    "botao":"b1",
+    "video": "bpm4Q-EL_mA"
+  },
+  {
+    "id": 34,
+    "nome": "Super Lucky's Tale ",
+    "preco": "R$ 99,90",
+    "plataforma": "Xbox one",
+    "descricao":"Super Lucky’s Tale é um jogo de plataforma 3D lançado em 2017. O jogador controla Lucky, uma raposa aventureira, em fases coloridas cheias de saltos, coleta de tesouros e quebra-cabeças, enfrentando inimigos para salvar o mundo da malvada Jinx.",
+    "imagem": "imagens/xbox/xboxone/one10.png",
+    "botao":"b1",
+    "video": "ssDRgxuF9fM"
+  },
+  {
+    "id": 35,
+    "nome": "Forza Motorsport 6 ",
+    "preco": "R$ 299,90",
+    "plataforma": "Xbox one",
+    "descricao":"Forza Motorsport 6 é um jogo de corrida lançado em 2015 pela Turn 10 Studios. Ele oferece simulação realista de direção, diversos carros licenciados, pistas detalhadas e modos de competição solo e multiplayer.",
+    "imagem": "imagens/xbox/xboxone/one11.png",
+    "botao":"b1",
+    "video": "ubRQ7fDTX1s"
+  },
+  {
+    "id": 36,
+    "nome": "Titan Fall 2",
+    "preco": "R$ 129,90",
+    "plataforma": "Xbox one",
+    "descricao":"Titanfall 2 é um jogo de tiro em primeira pessoa lançado em 2016 pela Respawn Entertainment. O jogo combina combate ágil de piloto, lutas com gigantescos robôs chamados Titans e uma campanha single-player envolvente, além de modos multiplayer rápidos e estratégicos.",
+    "imagem": "imagens/xbox/xboxone/one12.png",
+    "botao":"b1",
+    "video": "LwHsPFM_yzY"
+  },
+
+
+
+  {
+    "id": 37,
+    "nome": "Monster Hunter Wilds",
+    "preco": "R$ 379,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Você assume o papel de um caçador enviado à misteriosa “Terras Proibidas”, onde monstros poderosos dominam biomas variados. À medida que explora esse mundo vivo e em constante mudança, você enfrenta essas criaturas, coleta recursos para forjar armas e armaduras melhores, e revela segredos antigos sobre o ecossistema.",
+    "imagem": "imagens/xbox/xboxseriex/x1.png",
+    "botao":"b1",
+    "video": "TG_yZuxRme4"
+  },
+  {
+    "id": 38,
+    "nome": "Grand Theft Auto V  ",
+    "preco": "R$ 299,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Grand Theft Auto V é um jogo de ação e aventura em mundo aberto onde você controla três criminosos em San Andreas, realizando assaltos, explorando a cidade de Los Santos e participando de diversas atividades, com liberdade total e modos online cooperativo e competitivo.",
+    "imagem": "imagens/xbox/xboxseriex/x2.png",
+    "botao":"b1",
+    "video": "x0IG_zcYs-0"
+  },
+  {
+    "id": 39,
+    "nome": "Grand Theft Auto VI ",
+    "preco": "R$ 999,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Um jogo de ação‑aventura em mundo aberto da Rockstar Games, ambientado no fictício estado de Leonida (inspirado na Flórida) e centrado na dupla de criminosos Jason Duval e Lucia Caminos, que se vê envolvida em uma grande conspiração.",
+    "imagem": "imagens/xbox/xboxseriex/x3.png",
+    "botao":"b1",
+    "video": "Ny9U3VKzROI"
+  },
+  {
+    "id": 40,
+    "nome": "Elden Ring",
+    "preco": "R$ 299,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Elden Ring é um RPG de ação em mundo aberto lançado em 2022 pela FromSoftware. O jogo se passa nas “Terras Intermédias”, onde você assume o papel de um “Maculado” em busca de restaurar o poder do Anel Prístino (Elden Ring) enfrentando criaturas poderosas, explorando vastos cenários e dominando combates desafiadores.",
+    "imagem": "imagens/xbox/xboxseriex/x4.png",
+    "botao":"b1",
+    "video": "PLo-TYCt1RY"
+  },
+  {
+    "id": 41,
+    "nome": "Persona 5 Tactica",
+    "preco": "R$ 299,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Um RPG tático por turnos ambientado no universo de Persona 5, onde os Ladrões‑Fantasma são transportados para um reino alternativo sob opressão tirânica e se aliam a uma revolucionária chamada Erina para liderar uma revolta.",
+    "imagem": "imagens/xbox/xboxseriex/x5.png",
+    "botao":"b1",
+    "video": "6iPrNxNdmhk"
+  },
+  {
+    "id": 42,
+    "nome": "Soul Hackers 2 ",
+    "preco": "R$ 129,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Em um Japão cyberpunk onde humanos e demônios coexistem nas sombras, você assume o papel de Ringo (e mais tarde Figue), agentes de uma IA chamada Aion, que devem investigar uma catástrofe iminente e impedir o apocalipse recrutando demônios, formando pactos e explorando masmorras sombrias.",
+    "imagem": "imagens/xbox/xboxseriex/x6.png",
+    "botao":"b1",
+    "video": "Q8K2PTs8I3I"
+  },
+  {
+    "id": 43,
+    "nome": "Forza Horizon 5 ",
+    "preco": "R$ 279,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Forza Horizon 5 é um jogo de corrida em mundo aberto ambientado no México, onde você explora desertos, selvas, praias e vulcões ao volante de centenas de carros, com jogabilidade casual e modos sociais online.",
+    "imagem": "imagens/xbox/xboxseriex/x7.png",
+    "botao":"b1",
+    "video": "FYH9n37B7Yw"
+  },
+  {
+    "id": 44,
+    "nome": "Forza Motorsport ",
+    "preco": "R$ 279,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Um simulador de corrida realista para Xbox Series X|S e PC, que coloca você ao volante de mais de 500 carros em pistas mundialmente famosas, com física avançada, tempo e clima dinâmicos e visual de última geração.",
+    "imagem": "imagens/xbox/xboxseriex/x8.png",
+    "botao":"b1",
+    "video": "aL4h5cMONIs"
+  },
+  {
+    "id": 45,
+    "nome": "unicorn Verlord",
+    "preco": "R$ 299,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Um RPG tático de fantasia onde você assume o papel do príncipe exilado Alain e lidera um exército diversificado para libertar o continente de Zenoiran Empire, comandando mais de 60 personagens em batalhas estratégicas e explorando livremente o mundo.",
+    "imagem": "imagens/xbox/xboxseriex/x9.png",
+    "botao":"b1",
+    "video": "magEXZyx5YM"
+  },
+  {
+    "id": 46,
+    "nome": "Albatroz",
+    "preco": "R$ 99,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Um RPG de aventura em que você assume o papel de Isla, viajando por um reino sobrenatural chamado Terras Proibidas em busca de seu irmão desaparecido na mítica Montanha Albatroz, enfrentando ambientes desafiadores, explorando paisagens vastas e descobrindo verdades sobre si mesma.",
+    "imagem": "imagens/xbox/xboxseriex/x10.png",
+    "botao":"b1",
+    "video": "IDDAhLZ8tNc"
+  },
+  {
+    "id": 47,
+    "nome": "Shin Megami Tensei V ",
+    "preco": "R$ 299,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Um RPG sombrio ambientado em uma Tóquio pós‑apocalíptica transformada no reino demoníaco de Da’at, onde você assume o papel de um estudante que se funde com um ente divino para virar um “Nahobino”. Recrute e funde demônios, enfrente anjos e criaturas infernais, e faça escolhas que moldam o destino do mundo.",
+    "imagem": "imagens/xbox/xboxseriex/x11.png",
+    "botao":"b1",
+    "video": "E6UQ5xn8_fY"
+  },
+  {
+    "id": 48,
+    "nome": "Demon Slayer The Hinokami Chronicles 2 ",
+    "preco": "R$ 129,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"Um jogo de luta em arena 3D baseado no anime Demon Slayer: Kimetsu no Yaiba, que permite reviver trechos dos arcos “Distrito do Entretenimento”, “Aldeia dos Ferreiros” e “Treinamento dos Hashiras”, com mais de 40 personagens jogáveis, incluindo os Hashiras e Demônios Superiores.",
+    "imagem": "imagens/xbox/xboxseriex/x12.png",
+    "botao":"b1",
+    "video": "OWSDZs6yDx4"
+  },
+
+
+
+
+  {
+    "id": 49,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 1.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 50,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 2.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 51,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 3.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 52,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 4.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 53,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 5.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 54,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 6.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 55,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 7.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 56,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 8.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 57,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 9.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 58,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 10.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 59,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 11.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 60,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 12.png",
+    "botao":"b2",
+    "video": ""
+  },
+
+
+
+
+  {
+    "id": 61,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 1.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 62,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 2.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 63,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 3.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 64,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 4.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 65,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 5.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 66,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 6.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 67,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 7.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 68,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 8.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 69,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 9.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 70,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 10.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 71,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 11.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 72,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 12.png",
+    "botao":"b2",
+    "video": ""
+  },
+
+
+
+
+  {
+    "id": 73,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 1.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 74,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 2.png",
+    "botao":"b2",
+    "video": ""
+  },
+
+
+
+  {
+    "id": 75,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 3.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 76,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 4.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 77,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 5.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 78,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 6.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 79,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 7.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 80,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 8.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 81,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 9.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 82,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 10.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 83,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 11.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 84,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 12.png",
+    "botao":"b2",
+    "video": ""
+  },
+
+
+
+
+  {
+    "id": 85,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 1.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 86,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 2.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 87,
+    "nome": "TESTE1 ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 3.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 88,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 4.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 89,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 5.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 90,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 6.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 91,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 7.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 92,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 8.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 93,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 9.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 94,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 10.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 95,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 11.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 96,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 12.png",
+    "botao":"b2",
+    "video": ""
+  },
+  
+
+
+
+
+  {
+    "id": 97,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 1.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 98,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 2.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 99,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 3.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 100,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 4.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 101,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 5.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 102,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 6.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 103,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 7.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 104,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 8.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 105,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 9.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 106,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 10.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 107,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 11.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 108,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 12.png",
+    "botao":"b3",
+    "video": ""
+  },
+
+
+
+  {
+    "id": 109,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 1.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 110,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 2.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 111,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 3.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 112,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 4.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 113,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 5.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 114,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 6.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 115,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 7.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 116,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 8.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 117,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 9.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 118,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 10.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 119,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 11.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 120,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 12.png",
+    "botao":"b3",
+    "video": ""
+  },
+
+
+
+
+   {
+    "id": 121,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 1.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 122,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 2.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 123,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 3.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 124,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 4.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 125,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 5.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 126,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 6.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 127,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 7.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 128,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 8.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 129,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 9.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 130,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 10.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 131,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 11.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 132,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 12.png",
+    "botao":"b3",
+    "video": ""
+  },
+
+
+
+
+  {
+    "id": 133,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 1.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 134,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 2.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 135,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 3.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 136,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 4.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 137,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 5.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 138,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 6.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 139,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 7.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 140,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 8.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 141,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 9.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 142,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 10.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 143,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 11.png",
+    "botao":"b3",
+    "video": ""
+  },
+  {
+    "id": 144,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 12.png",
+    "botao":"b3",
+    "video": ""
+  },
+
+
+
+  {
+    "id": 145,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox/xbox13.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 146,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox/xbox14.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 147,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox/xbox15.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 148,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox/xbox16.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 149,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox/xbox17.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 150,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Classico",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox/xbox18.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 151,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox 360",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox360/360 13.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 152,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox 360",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox360/360 14.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 153,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox 360",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox360/360 15.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 154,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox 360",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox360/360 16.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 155,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox 360",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox360/360 17.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 156,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox 360",
+    "descricao":"",
+    "imagem": "imagens/xbox/xbox360/360 18.png",
+    "botao":"b1",
+    "video": ""
+  },
+
+  {"id": 157,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox one",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxone/one13.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 158,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox one",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxone/one14.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 159,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox one",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxone/one15.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 160,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox one",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxone/one16.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 161,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox one",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxone/one17.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 162,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox one",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxone/one18.png",
+    "botao":"b1",
+    "video": ""
+  },
+
+  {
+    "id": 163,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxseriex/x13.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 164,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxseriex/x14.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 165,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxseriex/x15.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 166,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxseriex/x16.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 167,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxseriex/x17.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 168,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Xbox Serie X",
+    "descricao":"",
+    "imagem": "imagens/xbox/xboxseriex/x18.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 169,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 13.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {    
+    "id": 170,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 14.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 171,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 15.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 172,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 16.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 173,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 17.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 174,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 2",
+    "descricao":"",
+    "imagem": "imagens/play/ps2/ps2 18.png",
+    "botao":"b2",
+    "video": ""
+  },
+
+  {
+    "id": 175,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 13.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 176,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 14.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 177,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 15.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 178,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 16.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 179,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 17.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 180,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 3",
+    "descricao":"",
+    "imagem": "imagens/play/ps3/ps3 18.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 181,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 13.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 182,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 14.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 183,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 15.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 184,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 16.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 185,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 17.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 186,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 4",
+    "descricao":"",
+    "imagem": "imagens/play/ps4/ps4 18.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 187,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 13.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 188,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 14.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 189,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 15.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 190,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 16.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 191,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 17.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 192,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Play Station 5",
+    "descricao":"",
+    "imagem": "imagens/play/ps5/ps5 18.png",
+    "botao":"b2",
+    "video": ""
+  },
+  {
+    "id": 193,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 13.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 194,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 14.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 195,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 15.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 196,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 16.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 197,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 17.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 198,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Wii",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wii/wii 18.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 199,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 13.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 200,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 14.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 201,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 15.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 202,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 16.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 203,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 17.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 204,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo WiiU",
+    "descricao":"",
+    "imagem": "imagens/nintendo/wiiu/wiiu 18.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 205,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 13.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 206,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 14.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 207,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 15.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 208,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 16.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 209,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 17.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 210,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch/ns 18.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 211,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 13.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 212,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 14.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 213,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 15.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 214,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 16.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 215,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 17.png",
+    "botao":"b1",
+    "video": ""
+  },
+  {
+    "id": 216,
+    "nome": "TESTE ",
+    "preco": "R$ 19,90",
+    "plataforma": "Nintendo Switch2",
+    "descricao":"",
+    "imagem": "imagens/nintendo/switch 2/s2 18.png",
+    "botao":"b1",
+    "video": ""
+  }
+
+
+
+
+
+]
+

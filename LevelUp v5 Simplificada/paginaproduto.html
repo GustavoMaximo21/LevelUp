@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Detalhes do Produto</title>
+  <link rel="stylesheet" href="paginaproduto.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="shortcut icon" href="imagens/zlogo.png" type="image/x-icon"  >
+</head>
+<body>
+  <header>
+
+
+
+        <img src="imagens/zlogo.png" width="40">
+        <span>LevelUp</span><br><br>
+
+
+        <nav>
+            <a href="LojaGame.html" class="binicio"> Inicio</a>
+            <a href="XBox.html" class="bxbox"> XBox</a>
+            <a href="Playstation.html" class="bplay"> Play Station</a>
+            <a href="Nintendo.html" class="bnin"> Nintendo</a>
+            
+        </nav>
+
+        <hr>
+    </header>
+    <a href="javascript:history.back()" class="b4">← Voltar</a><br><br>
+
+  
+
+  <div id="produto" class="produto"></div>
+
+  <script>
+    // Pega o ID da URL (ex: produto.html?id=2)
+    const params = new URLSearchParams(window.location.search);
+    const id = parseInt(params.get("id"));
+
+    // Busca os produtos do JSON
+    fetch("produtos.json")
+      .then(res => res.json())
+      .then(produtos => {
+        const produto = produtos.find(p => p.id === id);
+        const container = document.getElementById("produto");
+
+        if (produto) {
+          container.innerHTML = `
+            <img src="${produto.imagem}" alt="${produto.nome}">
+            <div>
+              <h1>${produto.nome}</h1>
+              <h3>${produto.plataforma}</h3>
+              <p> <strong>Preço:</strong> ${produto.preco}</p>
+              <p>${produto.descricao}</p>
+              <button type="button" class=${produto.botao}>Comprar 🛒</button>
+              <div class="trailer">
+                <h3>Trailer:</h3>
+                <iframe width="400" height="225"
+                  src="https://www.youtube.com/embed/${produto.video}"
+                  title="Trailer de ${produto.nome}"
+                  frameborder="0"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowfullscreen>
+                </iframe>
+              </div>
+            </div>
+          `;
+        } else {
+          container.innerHTML = "<p>Produto não encontrado!</p>";
+        }
+      })
+      .catch(err => console.error("Erro ao carregar produto:", err));
+  </script>
+  
+
+</body>
+</html>
